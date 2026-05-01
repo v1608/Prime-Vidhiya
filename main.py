@@ -133,4 +133,5 @@ def check_user(course: CourseData, user=Depends(verify_token)):
         "message": "Course selected successfully",
         "student": user["username"],
         "course": selected_course
+
     }

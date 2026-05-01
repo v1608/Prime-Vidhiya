@@ -4,4 +4,3 @@ uvicorn    # Runs the FastAPI application server
 
 pyjwt      # Used for creating and verifying JWT tokens
 
-pydantic   # Used for data validation and request body models
