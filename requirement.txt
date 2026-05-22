@@ -1,0 +1,7 @@
+flask 
+python-dotenv
+mysql-connector-python
+flask-cors
+python-slugify-
+gunicorn
+werkzeug
